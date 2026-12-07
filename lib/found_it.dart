@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'user.dart';
 
 class FoundIt extends StatelessWidget {
   const FoundIt({super.key});

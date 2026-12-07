@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'user.dart';
 
 class resources extends StatelessWidget {
   const resources({super.key});

@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
 import 'package:hawk/widgets/text_field.dart';
-import 'user.dart ';
 import 'otp_page.dart';
 
 
