@@ -1,11 +1,16 @@
 
 import 'package:flutter/material.dart';
 
-class CustomTextField extends StatelessWidget {
+// ignore: must_be_immutable
+class CustomTextField extends StatefulWidget {
   String hinttext;
   CustomTextField({super.key, required this.hinttext});
 
+  @override
+  State<CustomTextField> createState() => _CustomTextFieldState();
+}
 
+class _CustomTextFieldState extends State<CustomTextField> {
   @override
   Widget build(BuildContext context) {
     return Padding(
@@ -28,7 +33,7 @@ class CustomTextField extends StatelessWidget {
           borderRadius: BorderRadius.circular(10),
           borderSide:  const BorderSide(color: Color.fromARGB(255, 255, 255, 255),width: 2)  
         ), 
-        hintText: hinttext,hintStyle:  TextStyle(fontSize: 16,fontWeight: FontWeight.bold,color: Color.fromARGB(255, 255, 254, 246)),
+        hintText: widget.hinttext,hintStyle:  TextStyle(fontSize: 16,fontWeight: FontWeight.bold,color: Color.fromARGB(255, 255, 254, 246)),
       ),
                           ),
     );

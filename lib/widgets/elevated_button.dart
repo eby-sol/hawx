@@ -1,9 +1,15 @@
 import 'package:flutter/material.dart';
 
-class CustomElevatedButton extends StatelessWidget {
+// ignore: must_be_immutable
+class CustomElevatedButton extends StatefulWidget {
   String buttontext;
   CustomElevatedButton({super.key,required this.buttontext});
 
+  @override
+  State<CustomElevatedButton> createState() => _CustomElevatedButtonState();
+}
+
+class _CustomElevatedButtonState extends State<CustomElevatedButton> {
   @override
   Widget build(BuildContext context) {
     return  ElevatedButton(
@@ -14,7 +20,7 @@ class CustomElevatedButton extends StatelessWidget {
                         fixedSize: const Size(240, 50),
                         shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(50))
                       ),
-                    child: Text(buttontext,style: TextStyle(
+                    child: Text(widget.buttontext,style: TextStyle(
                       fontWeight: FontWeight.bold,
                        fontSize: 18)
                        

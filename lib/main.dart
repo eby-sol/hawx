@@ -1,7 +1,5 @@
 import 'package:flutter/material.dart';
 import 'package:hawk/welcome.dart';
-import 'user.dart';
-import 'report.dart';
 void main(){
 runApp(MyApp());
   

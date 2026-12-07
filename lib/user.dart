@@ -1,5 +1,8 @@
 import 'package:flutter/material.dart';
-//import 'package:flutter_titled_container/flutter_titled_container.dart';
+import 'package:hawk/help_support.dart';
+import 'package:hawk/reward.dart';
+import 'package:hawk/user_report.dart';
+import 'help_support.dart';//import 'package:flutter_titled_container/flutter_titled_container.dart';
 class UserPro extends StatelessWidget {
   const UserPro({Key? key}) : super(key: key);
 
@@ -81,10 +84,10 @@ elevation: 0.0,
                   padding: const EdgeInsets.only(top: 150,bottom: 50),
                   child: Container(
                     height: 350,
-                    width: 400,
+                    width: 350,
                     decoration: BoxDecoration(
                       color: const Color.fromRGBO(255, 255, 255, 1),
-                      border: Border.all(width: 2,color:  Color.fromRGBO(52, 161, 195, 1)),
+                      border: Border.all(width: 2,color:  Color.fromRGBO(8, 78, 99, 1)),
                       borderRadius: const BorderRadius.all(
                         Radius.circular(21),
                       ),
@@ -94,7 +97,7 @@ elevation: 0.0,
                       children: [
                         InkWell(
                           onTap: () {
-                          //  Navigator.of(context).push(MaterialPageRoute(builder: (BuildContext context)=>const qrpage()));
+                         Navigator.of(context).push(MaterialPageRoute(builder: (BuildContext context)=>const UserReport()));
                           },
                           child: Row(
                             children: const [
@@ -104,7 +107,7 @@ elevation: 0.0,
                                 child: Text(
                                     "Reports",
                                 style: TextStyle(
-                                color: Color.fromRGBO(0, 0, 0, 1),
+                                color: Color.fromRGBO(8, 78, 99, 1),
                                 fontSize: 25,
                                 fontWeight: FontWeight.w700,
                                 fontFamily: 'Roboto',
@@ -116,19 +119,19 @@ elevation: 0.0,
                                 child: Icon(
                                   Icons.report_gmailerrorred,
                                   size: 43.5,
-                                  color:  Color.fromRGBO(52, 161, 195, 1),
+                                  color: Color.fromRGBO(8, 78, 99, 1),
                                 ),
                               ),
                             ],
                           ),
                         ),
                         const Divider(
-                          color:  Color.fromRGBO(52, 161, 195, 1),
+                          color: Color.fromRGBO(8, 78, 99, 1),
                           thickness: 2,
                         ),
                         InkWell(
                           onTap: (){
-                           // Navigator.of(context).push(MaterialPageRoute(builder: (BuildContext)=>const patientpg()));
+                           Navigator.of(context).push(MaterialPageRoute(builder: (BuildContext)=>const reward()));
                           },
                             child: Row(
                               children: const [
@@ -137,7 +140,7 @@ elevation: 0.0,
                                 child: Text(
                                     "Rewards",
                                 style: TextStyle(
-                                color: Color.fromRGBO(19, 86, 109, 1),
+                                color: Color.fromRGBO(8, 78, 99, 1),
                                 fontSize: 25,
                                 fontWeight: FontWeight.w700,
                                 fontFamily: 'Roboto',
@@ -149,7 +152,7 @@ elevation: 0.0,
                                   child: Icon(
                                     Icons.wallet_giftcard_rounded,
                                     size: 43.5,
-                                      color: Color.fromRGBO(52, 161, 195, 1)
+                                      color:Color.fromRGBO(8, 78, 99, 1)
                                   ),
                                 ),
                                
@@ -157,11 +160,14 @@ elevation: 0.0,
                             ),
                         ),
                         const Divider(
-                          color:  Color.fromRGBO(52, 161, 195, 1),
+                          color: Color.fromRGBO(8, 78, 99, 1),
                           thickness: 2,
                         ),
                         InkWell(
-                          onTap: (){},
+                          onTap: (){
+                           Navigator.of(context).push(MaterialPageRoute(builder: (BuildContext)=>const HelpSupport()));
+
+                          },
                           child: Row(
                             children: const [
                                Padding(
@@ -169,7 +175,7 @@ elevation: 0.0,
                                 child: Text(
                                     "Help & Support",
                                 style: TextStyle(
-                                color: Color.fromRGBO(19, 86, 109, 1),
+                                color:Color.fromRGBO(8, 78, 99, 1),
                                 fontSize: 25,
                                 fontWeight: FontWeight.w700,
                                 fontFamily: 'Roboto',
@@ -177,11 +183,11 @@ elevation: 0.0,
                                 ),
                               ),
                               Padding(
-                                padding: EdgeInsets.fromLTRB(90, 5, 0, 0),
+                                padding: EdgeInsets.fromLTRB(80, 5, 0, 0),
                                 child: Icon(
                                   Icons.help_outline_sharp,
                                   size: 43.5,
-                                    color:  Color.fromRGBO(52, 161, 195, 1)
+                                    color: Color.fromRGBO(8, 78, 99, 1)
                                 ),
                               ),
                              

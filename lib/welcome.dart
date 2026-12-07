@@ -1,7 +1,5 @@
 import 'package:flutter/material.dart';
 import 'package:hawk/login.dart';
-import 'package:hawk/report.dart';
-import 'package:hawk/user.dart';
 import 'community.dart';
 
 class ScreenWelcome extends StatelessWidget {
@@ -12,20 +10,8 @@ class ScreenWelcome extends StatelessWidget {
      return MaterialApp(
       debugShowCheckedModeBanner: false,
       home: Scaffold(
-         backgroundColor:Color.fromARGB(255, 255, 255, 255),
-       appBar: AppBar(
-  backgroundColor:const Color.fromARGB(255, 60, 113, 120),
-  elevation: 0,
+         backgroundColor:Color.fromARGB(255, 60, 113, 120),
       
-     leading: 
-       Padding(
-         padding: const EdgeInsets.all(8.0),
-         child: CircleAvatar(backgroundImage: AssetImage("assets/logo.jpg",),
-             ),
-       ),
-    
-      
-      ),
 
 
         body:SafeArea(
@@ -48,7 +34,8 @@ class ScreenWelcome extends StatelessWidget {
                     child: ElevatedButton(
                           onPressed: () {  Navigator.push(
                           context,
-                          MaterialPageRoute(builder: (context) => const ScreenLogin()),
+                          MaterialPageRoute(builder: (context) => const ScreenLogin
+                          ()),
                         ); },
                           style: ElevatedButton.styleFrom(
                             backgroundColor: const Color.fromARGB(255, 60, 113, 120),

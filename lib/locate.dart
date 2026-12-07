@@ -23,69 +23,148 @@ class locate extends StatelessWidget {
               ),
               title: Text('Locate Plant'),
             ),
-body: SafeArea(
-  child:   Column(
-    children: [
-      Container(
-         height: 200,
-         width: 200,
-        child: Image.asset('assets/logo.jpg',),
-      ),
-       Padding(
-         padding: const EdgeInsets.all(20.0),
-         child: TextFormField(
-          
-            minLines: 6,
-            maxLines: null,
-            keyboardType: TextInputType.multiline,
-            decoration: InputDecoration(
-            alignLabelWithHint: true,
-            border: OutlineInputBorder(borderRadius: BorderRadius.circular(15)),
-             enabledBorder: OutlineInputBorder(
-          borderRadius: BorderRadius.circular(10),
-          borderSide:  const BorderSide(color:  Color.fromARGB(255, 2, 110, 140),width: 2),    
+body: SingleChildScrollView(
+  child:   SafeArea(
+  
+    child:   Column(
+  
+      children: [
+  
+        Container(
+  
+           height: 200,
+  
+           width: 200,
+  
+          child: Image.asset('assets/logo.jpg',),
+  
         ),
-        focusedBorder: OutlineInputBorder(
-           borderRadius: BorderRadius.circular(10),
-          borderSide:  const BorderSide(color:  Color.fromARGB(255, 2, 110, 140),width: 2)
-        ),
-       
-        disabledBorder: OutlineInputBorder(
-          borderRadius: BorderRadius.circular(10),
-          borderSide:  const BorderSide(color:  Color.fromARGB(255, 2, 110, 140),width: 2)  
-        ), 
-            labelText: 'Enter text',
-            hintText: 'Enter Description ',
+  
+         Padding(
+  
+           padding: const EdgeInsets.all(20.0),
+  
+           child: TextFormField(
+  
+            
+  
+              minLines: 6,
+  
+              maxLines: null,
+  
+              keyboardType: TextInputType.multiline,
+  
+              decoration: InputDecoration(
+  
+              alignLabelWithHint: true,
+  
+              border: OutlineInputBorder(borderRadius: BorderRadius.circular(15)),
+  
+               enabledBorder: OutlineInputBorder(
+  
+            borderRadius: BorderRadius.circular(10),
+  
+            borderSide:  const BorderSide(color:  Color.fromARGB(255, 2, 110, 140),width: 2),    
+  
           ),
-             ),
-       ),
-      Padding(
-                        padding: const EdgeInsets.all(40),
-                        child: ElevatedButton.icon(onPressed:(){}, label: Text('Location',) ,icon: Icon(Icons.location_pin,color: Color.fromARGB(255, 255, 255, 255),),
-                        style: ElevatedButton.styleFrom(
-                          fixedSize: Size(300, 50),
-                          backgroundColor: Color.fromARGB(255, 2, 110, 140),
-                          shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(40))
+  
+          focusedBorder: OutlineInputBorder(
+  
+             borderRadius: BorderRadius.circular(10),
+  
+            borderSide:  const BorderSide(color:  Color.fromARGB(255, 2, 110, 140),width: 2)
+  
+          ),
+  
+         
+  
+          disabledBorder: OutlineInputBorder(
+  
+            borderRadius: BorderRadius.circular(10),
+  
+            borderSide:  const BorderSide(color:  Color.fromARGB(255, 2, 110, 140),width: 2)  
+  
+          ), 
+  
+              labelText: 'Enter text',
+  
+              hintText: 'Enter Description ',
+  
+            ),
+  
+               ),
+  
+         ),
+  
+        Padding(
+  
+                          padding: const EdgeInsets.all(40),
+  
+                          child: ElevatedButton.icon(onPressed:(){}, label: Text('Location',) ,icon: Icon(Icons.location_pin,color: Color.fromARGB(255, 255, 255, 255),),
+  
+                          style: ElevatedButton.styleFrom(
+  
+                            fixedSize: Size(300, 50),
+  
+                            backgroundColor: Color.fromARGB(255, 2, 110, 140),
+  
+                            shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(40))
+  
+                            
+  
+                          ),
+  
+                          ),
+  
+                        ),
+  
+                       Padding(
+  
+                          padding: const EdgeInsets.all(40),
+  
+                          child: ElevatedButton.icon(onPressed:(){}, label: Text('Upload Image',) ,icon: Icon(Icons.camera,color: Color.fromARGB(255, 255, 255, 255),),
+  
+                          style: ElevatedButton.styleFrom(
+  
+                            fixedSize: Size(300, 50),
+  
+                            backgroundColor: Color.fromARGB(255, 2, 110, 140),
+  
+                            shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(40))
+  
+                            
+  
+                          ),
+  
+                          ),
+  
+                        ),
+                         Padding(
+                       padding: const EdgeInsets.all(55.0),
+                       child: ElevatedButton(
+                             onPressed: () {  },
+                             style: ElevatedButton.styleFrom(
+                               backgroundColor: Color.fromARGB(255, 33, 43, 43),
+                               fixedSize: const Size(90, 50),
+                               shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(50))
+                             ),
+                           child: const Text('Submit',style: TextStyle(
+                             fontWeight: FontWeight.bold,
+                              fontSize: 18)
+                              ),
+                           ),
+                     ),
+  
                           
-                        ),
-                        ),
-                      ),
-                     Padding(
-                        padding: const EdgeInsets.all(40),
-                        child: ElevatedButton.icon(onPressed:(){}, label: Text('Upload Image',) ,icon: Icon(Icons.camera,color: Color.fromARGB(255, 255, 255, 255),),
-                        style: ElevatedButton.styleFrom(
-                          fixedSize: Size(300, 50),
-                          backgroundColor: Color.fromARGB(255, 2, 110, 140),
-                          shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(40))
-                          
-                        ),
-                        ),
-                      ),
-                        
-    ],
-  )
-                  
-                ),
+  
+      ],
+  
+    )
+  
+                    
+  
+                  ),
+),
       ),
     );
   }
